@@ -12,7 +12,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [api-platform/core](https://github.com/api-platform/core) ([v4.3.23](https://github.com/api-platform/core/releases/tag/v4.3.23), 3 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [api-platform/core](https://github.com/api-platform/core) ([v4.4.12](https://github.com/api-platform/core/releases/tag/v4.4.12), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 4 days ago) - The Symfony PHP framework
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.4.6](https://github.com/Spomky-Labs/otphp/releases/tag/11.4.6), 1 week ago) - TOTP and HOTP one-time passwords.
 - [CtrlSpice/otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) ([v0.9.1](https://github.com/CtrlSpice/otel-desktop-viewer/releases/tag/v0.9.1), 1 week ago) - A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.
