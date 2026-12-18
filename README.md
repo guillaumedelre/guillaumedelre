@@ -12,8 +12,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 day ago) - The Symfony PHP framework
-- [CtrlSpice/otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) ([v0.10.0](https://github.com/CtrlSpice/otel-desktop-viewer/releases/tag/v0.10.0), 1 day ago) - A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.
-- [dg/bypass-finals](https://github.com/dg/bypass-finals) ([v1.11.2](https://github.com/dg/bypass-finals/releases/tag/v1.11.2), 2 days ago) - Removes `final` and `readonly` keywords from source code on-the-fly and allows mocking of final methods and classes. It can be used together with any test tool such as PHPUnit or Mockery.
-- [api-platform/core](https://github.com/api-platform/core) ([v4.4.12](https://github.com/api-platform/core/releases/tag/v4.4.12), 3 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 2 days ago) - The Symfony PHP framework
+- [CtrlSpice/otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) ([v0.10.0](https://github.com/CtrlSpice/otel-desktop-viewer/releases/tag/v0.10.0), 2 days ago) - A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.
+- [dg/bypass-finals](https://github.com/dg/bypass-finals) ([v1.11.2](https://github.com/dg/bypass-finals/releases/tag/v1.11.2), 3 days ago) - Removes `final` and `readonly` keywords from source code on-the-fly and allows mocking of final methods and classes. It can be used together with any test tool such as PHPUnit or Mockery.
+- [api-platform/core](https://github.com/api-platform/core) ([v4.4.12](https://github.com/api-platform/core/releases/tag/v4.4.12), 4 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.4.6](https://github.com/Spomky-Labs/otphp/releases/tag/11.4.6), 1 week ago) - TOTP and HOTP one-time passwords.
