@@ -12,7 +12,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.3](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.3), 3 days ago) - TOTP and HOTP one-time passwords.
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.3](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.3), 4 days ago) - TOTP and HOTP one-time passwords.
 - [CtrlSpice/otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) ([v0.10.1](https://github.com/CtrlSpice/otel-desktop-viewer/releases/tag/v0.10.1), 1 week ago) - A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.
 - [api-platform/core](https://github.com/api-platform/core) ([v5.1.0](https://github.com/api-platform/core/releases/tag/v5.1.0), 1 week ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 week ago) - The Symfony PHP framework
