@@ -12,8 +12,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [CtrlSpice/otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) ([v0.11.1](https://github.com/CtrlSpice/otel-desktop-viewer/releases/tag/v0.11.1), today) - A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), 1 day ago) - The Symfony PHP framework
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.6.2](https://github.com/Spomky-Labs/otphp/releases/tag/11.6.2), 2 days ago) - TOTP and HOTP one-time passwords.
-- [api-platform/core](https://github.com/api-platform/core) ([v4.3.24](https://github.com/api-platform/core/releases/tag/v4.3.24), 2 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [CtrlSpice/otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) ([v0.11.1](https://github.com/CtrlSpice/otel-desktop-viewer/releases/tag/v0.11.1), 1 day ago) - A friendly OpenTelemetry desktop app for traces, metrics, and logs, built for humans and coding agents.
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), 2 days ago) - The Symfony PHP framework
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.6.2](https://github.com/Spomky-Labs/otphp/releases/tag/11.6.2), 3 days ago) - TOTP and HOTP one-time passwords.
+- [api-platform/core](https://github.com/api-platform/core) ([v4.3.24](https://github.com/api-platform/core/releases/tag/v4.3.24), 3 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [dg/bypass-finals](https://github.com/dg/bypass-finals) ([v1.11.2](https://github.com/dg/bypass-finals/releases/tag/v1.11.2), 2 weeks ago) - Removes `final` and `readonly` keywords from source code on-the-fly and allows mocking of final methods and classes. It can be used together with any test tool such as PHPUnit or Mockery.
